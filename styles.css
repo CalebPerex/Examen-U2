@@ -1,0 +1,72 @@
+/* =========================
+   ESTILOS PARA CREADORES
+========================= */
+
+.contenedor-creadores {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 60px 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    width: 280px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+    border-top: 6px solid #f97316;
+}
+
+.card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #f97316;
+}
+
+.card p {
+    margin: 8px 0;
+    font-size: 16px;
+    color: #000000;
+}
+
+/* Botón Inicio */
+
+.botones {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.btn {
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #f97316, #ea580c);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ea580c, #c2410c);
+}
+
+
+@media (max-width: 1000px) {
+
+    .contenedor-creadores {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
